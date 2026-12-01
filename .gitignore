@@ -1,0 +1,21 @@
+# Terraform / HCP-TF local artifacts
+**/.terraform/
+**/.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfplan.json
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+terraform.tfvars
+*.auto.tfvars
+!terraform.tfvars.example
+!*.tfvars.example
+.env
+agents/.env
+*.pem
+.DS_Store
